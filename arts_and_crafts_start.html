@@ -6,6 +6,10 @@
     <title>Arts and Crafts</title>
 
     <style>
+        :root {
+            --tab-border-width: 0.125em;   /* adjust to taste */
+            --tab-border-color: #909bb5;
+        }
         *{
             border : 0 ;
             margin : 0 ; 
@@ -25,6 +29,7 @@
         }
         #sidebar,#landing-page{
             padding:2em;
+            text-decoration: none;
         }
         #sidebar{
             grid-area : sidebar ;
@@ -32,36 +37,37 @@
             border-right-color: #394053;
             border-right-width: 0.1em;
             display: grid;
+            text-decoration: none;
             grid-template: 
             "sidebar-listing"
             / 1fr;
         }
         .sidebar-header{
             background-color: #AAB2C5;
-            padding: 1em;
-            font-size: 25px;
-            /*
-            height: 1em;
-            border-top-style: solid;
-            border-top-color: #394053;
-            border-top-width: 0.1em;
-            */
+            padding: 0.5em;
+            font-size: 30px;
+            border-radius: 20px 20px 20px 20px;
             text-align: center;
+            text-decoration: none;
             vertical-align: middle ;
+            text-decoration: none;
         }
         .sidebar-element{
+            border-radius: 20px 20px 20px 20px;
             background-color: #C2C8D6;
             padding: 0.75em;
             font-size: 25px;
-            /*
-            height: 1em;
-            border-top-style: solid;
-            border-top-color: #394053;
-            border-top-width: 0.075em;
-            */
+            text-decoration: none;
+            border-bottom-style: solid;
+            border-bottom-color: #AAB2C5;
+            border-bottom-width: var(--tab-border-width);
+        }
+        .sidebar-element:hover {
+            text-decoration: underline;
         }
         .link-block{
             display: block;
+            text-decoration: none;
         }
         #landing-page{
             grid-area : landing-page ;
@@ -96,7 +102,7 @@
         <div class="sidebar-element" id="sidebar-listing"><h5><a href="subpages/sewing_non_clothes.html" class="link-block">Sewing (not clothes)</a></h5></div> 
         <div class="sidebar-element" id="sidebar-listing"><h5><a href="subpages/knitting.html" class="link-block">Knitting</a></h5></div>
         <div class="sidebar-element" id="sidebar-listing"><h5><a href="subpages/mending.html" class="link-block">Tailoring and Mending</a></h5></div>
-        <div class="sidebar-element" id="sidebar-listing"><h5><a href="subpages/kloeppeln.html" class="link-block">Klöppeln</a> (in German)</h5></div>
+        <div class="sidebar-element" id="sidebar-listing"><h5><a href="subpages/kloeppeln.html" class="link-block">Klöppeln (in German)</a></h5></div>
         
         <div class="sidebar-header"  id="sidebar-listing"><h4>visual arts</h4></div>
         
@@ -115,7 +121,7 @@
         </div>
     </div>
     <footer id="footer">
-        All content on this page was created by me (without use of AI), see license <a href="https://github.com/milena-t/milena-t.github.io/blob/main/LICENSE">here</a>.
+        All content on this page was created by me, see license <a href="https://github.com/milena-t/milena-t.github.io/blob/main/LICENSE">here</a>.
     </footer>
 </div>
 
