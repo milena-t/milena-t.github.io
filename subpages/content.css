@@ -9,6 +9,7 @@
     background-color: #eaebee;
     display : grid ;
     grid-template:
+    
     "header-image header-image"
     "sidebar-contents main-body"
     "footer footer" 
@@ -16,6 +17,7 @@
 }
 #header-image{
     grid-area: header-image;
+    background-color: #C2C8D6;
     height: 12em
 }
 .center-content{
@@ -44,7 +46,7 @@
 .sidebar-element{
     background-color: #dddee5;
     padding: 1em;
-    border-radius: 10px 10px 10px 10px;
+    border-radius: 15px 15px 15px 15px;
     border-bottom-style: solid;
     border-bottom-color: #C2C8D6;
     border-bottom-width: var(--tab-border-width);
