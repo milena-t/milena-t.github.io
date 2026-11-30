@@ -4,18 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <title>Arts and Crafts</title>
+    
 
     <style>
+        :root {
+            --tab-border-width: 0.125em;   /* adjust to taste */
+            --tab-border-color: #909bb5;
+        }
         *{
             border : 0 ;
             margin : 0 ; 
             padding : 0 ;
-            color: #394053;
+            color: #44506e;
             font-family: Arial !important;
         }
         html,body { height:100%; }
         #outer-box{
-            background-color: #E0DEE3;
+            background-color: #eaebee;
             display : grid ;
             /*grid-template-columns: 1fr 3fr; /* 1/4 and 3/4 fractions of columns */
             grid-template:
@@ -29,8 +34,8 @@
         #sidebar{
             grid-area : sidebar ;
             border-right-style: solid ;
-            border-right-color: #394053;
-            border-right-width: 0.1em;
+            border-right-color: #44506e;
+            border-right-width: var(--tab-border-width);
             display: grid;
             grid-template: 
             "sidebar-listing"
@@ -38,21 +43,22 @@
         }
         .sidebar-header{
             background-color: #AAB2C5;
-            padding: 1em;
-            font-size: 25px;
-            /*
-            height: 1em;
-            border-top-style: solid;
-            border-top-color: #394053;
-            border-top-width: 0.1em;
-            */
+            padding: 0.5em;
+            font-size: 30px;
+            border-radius: 20px 20px 20px 20px;
             text-align: center;
             vertical-align: middle ;
+            text-decoration: none;
         }
         .sidebar-element{
+            border-radius: 20px 20px 20px 20px;
             background-color: #C2C8D6;
             padding: 0.75em;
             font-size: 25px;
+            text-decoration: none;
+            border-bottom-style: solid;
+            border-bottom-color: #AAB2C5;
+            border-bottom-width: var(--tab-border-width);
             /*
             height: 1em;
             border-top-style: solid;
@@ -60,8 +66,12 @@
             border-top-width: 0.075em;
             */
         }
+        .sidebar-element:hover {
+            text-decoration: underline;
+        }
         .link-block{
             display: block;
+            text-decoration: none;
         }
         #landing-page{
             grid-area : landing-page ;
@@ -71,8 +81,8 @@
             grid-area : footer ;
             background-color: #929cb5;
             padding:2em;
-            border-top-color: #394053;
-            border-top-width: 0.1em;
+            border-top-color: #44506e;
+            border-top-width: var(--tab-border-width);
             border-top-style: solid
         }
         .center {
@@ -90,15 +100,15 @@
 
         <div class="sidebar-header"  id="sidebar-listing"><h4>Science</h4></div>
         
-        <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://github.com/milena-t/PhD_chapter1" class="link-block">PhD chapter 1</a></h5></div> 
-        <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://github.com/milena-t/PhD_chapter2" class="link-block">PhD chapter 2</a></h5></div> 
-        <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://github.com/milena-t/PhD_chapter3" class="link-block">PhD chapter 3</a></h5></div> 
+        <div class="sidebar-element" id="sidebar-listing"><h5><a href="./Milena_Trabert_PhD_thesis_full.pdf" class="link-block">Download Milena Trabert's PhD Thesis</a></h5></div> 
+        <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://milena-t.github.io/PhD_chapter1" class="link-block">PhD chapter 1</a></h5></div> 
+        <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://milena-t.github.io/PhD_chapter3" class="link-block">PhD chapter 2</a></h5></div> 
+        <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://milena-t.github.io/PhD_chapter2" class="link-block">PhD chapter 3</a></h5></div> 
         <div class="sidebar-element" id="sidebar-listing"><h5><a href="https://milena-t.github.io/PhD_chapter4/" class="link-block">PhD chapter 4</a></h5></div> 
         
         <div class="sidebar-header"  id="sidebar-listing"><h4>Fun</h4></div>
         
         <div class="sidebar-element" id="sidebar-listing"><h5><a href="arts_and_crafts_start.html" class="link-block">Arts and Crafts</a></h5></div>
-    
     </div>
     <div id="landing-page">
         <!-- <h1>Milena's arts and crafts stuff</h1> -->

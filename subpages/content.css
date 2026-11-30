@@ -6,7 +6,7 @@
     font-family: Arial !important;
 }
 #outer-box{
-    background-color: #E0DEE3;
+    background-color: #eaebee;
     display : grid ;
     grid-template:
     "header-image header-image"
@@ -33,7 +33,7 @@
     padding: 1em;
     top:0;
     height:max-content;
-    max-height: 80vh;
+    max-height: 95vh;
     overflow-y: auto;
     position:sticky;
     display: grid;
@@ -41,15 +41,17 @@
     "sidebar-element"
     / 1fr;
 }
-
 .sidebar-element{
-    background-color: #C2C8D6;
+    background-color: #dddee5;
     padding: 1em;
-    
+    border-radius: 10px 10px 10px 10px;
     border-bottom-style: solid;
-    border-bottom-color: #394053;
-    border-bottom-width: 0.1em;
-    
+    border-bottom-color: #C2C8D6;
+    border-bottom-width: var(--tab-border-width);
+    text-decoration: none;
+}
+.sidebar-element:hover {
+    text-decoration: underline;
 }
 h1{
     padding-top:1.5em;
